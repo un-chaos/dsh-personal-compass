@@ -1,0 +1,62 @@
+{
+  "name": "dsh-personal-compass",
+  "version": "0.1.0",
+  "description": "A local-first personal brief for DeepSeek Harness: one inspectable page that every session can carry.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "personal-agent",
+    "personal-context",
+    "memory"
+  ],
+  "engines": {
+    "node": ">=22.0.0",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --test",
+    "test": "node --test"
+  },
+  "homepage": "https://github.com/un-chaos/dsh-personal-compass#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/un-chaos/dsh-personal-compass.git"
+  },
+  "bugs": {
+    "url": "https://github.com/un-chaos/dsh-personal-compass/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

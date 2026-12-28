@@ -1,0 +1,4 @@
+- insert:
+    - id: personal-compass
+      name: 'dsh-personal-compass'
+      config: {}

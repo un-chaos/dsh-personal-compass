@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Personal Compass",
+    "description": "Adds a Personal brief entry to the left sidebar: one inspectable, editable brief with your preferred name, context, current focus, working style, boundaries, and short notes. When enabled, the brief is added as background to the system prompt of sessions in this profile, and the personal_compass tool lets an agent read or update it only at your request. No extra model calls, third-party network requests, or hidden agents; the panel uses only a local same-origin API in DSH. Unsaved drafts stay in this browser tab’s sessionStorage until saved or discarded. Saved data lives in DSH_HOME/data/personal-compass/brief.json. Turning the plugin off removes the prompt section and tool while keeping the saved brief."
+  }
+}
